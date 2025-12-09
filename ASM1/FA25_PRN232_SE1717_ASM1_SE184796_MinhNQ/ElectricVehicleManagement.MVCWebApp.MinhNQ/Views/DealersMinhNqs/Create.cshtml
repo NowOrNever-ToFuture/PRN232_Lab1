@@ -1,0 +1,122 @@
+@model ElectricVehicleManagement.Repositories.MinhNQ.Models.DealersMinhNq
+
+@{
+    ViewData["Title"] = "Add New Dealer";
+}
+
+<div class="container mt-4">
+    <div class="bg-success text-white p-4 rounded mb-4 text-center">
+        <h1 class="mb-2">🏢 Add New Dealer</h1>
+        <p class="mb-0">Fill in the details to add a new dealer to the system</p>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow">
+                <div class="card-header bg-info text-white">
+                    <h4 class="mb-0">🔧 Dealer Information</h4>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Create">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+                     
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="DealerName" class="form-label fw-bold">🏢 Dealer Name</label>
+                                    <input asp-for="DealerName" class="form-control" placeholder="Enter dealer name" />
+                                    <span asp-validation-for="DealerName" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="Location" class="form-label fw-bold">📍 Location</label>
+                                    <input asp-for="Location" class="form-control" placeholder="Enter location" />
+                                    <span asp-validation-for="Location" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="ContactPerson" class="form-label fw-bold">👤 Contact Person</label>
+                                    <input asp-for="ContactPerson" class="form-control" placeholder="Enter contact person" />
+                                    <span asp-validation-for="ContactPerson" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="PhoneNumber" class="form-label fw-bold">📞 Phone Number</label>
+                                    <input asp-for="PhoneNumber" class="form-control" placeholder="Enter phone number" />
+                                    <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="ContractDate" class="form-label fw-bold">📅 Contract Date</label>
+                                    <input asp-for="ContractDate" class="form-control" type="date" />
+                                    <span asp-validation-for="ContractDate" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="IsActive" class="form-label fw-bold">✅ Is Active</label>
+                                    <select asp-for="IsActive" class="form-control">
+                                        <option value="">-- Select Status --</option>
+                                        <option value="true">✅ Active</option>
+                                        <option value="false">❌ Inactive</option>
+                                    </select>
+                                    <span asp-validation-for="IsActive" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="SalesTarget" class="form-label fw-bold">💰 Sales Target</label>
+                                    <input asp-for="SalesTarget" class="form-control" type="number" step="0.01" placeholder="Enter sales target" />
+                                    <span asp-validation-for="SalesTarget" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="DebtAmount" class="form-label fw-bold">💳 Debt Amount</label>
+                                    <input asp-for="DebtAmount" class="form-control" type="number" step="0.01" placeholder="Enter debt amount" />
+                                    <span asp-validation-for="DebtAmount" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group mb-3">
+                                    <label asp-for="ContractMinhNqid" class="form-label fw-bold">📄 Contract ID</label>
+                                    <select asp-for="ContractMinhNqid" class="form-control" asp-items="ViewBag.ContractMinhNqid">
+                                        <option value="">-- Select Contract --</option>
+                                    </select>
+                                    <span asp-validation-for="ContractMinhNqid" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group mt-4">
+                            <div class="d-flex gap-2">
+                                <button type="submit" class="btn btn-success btn-lg">💾 Save Dealer</button>
+                                <a asp-action="Index" class="btn btn-secondary btn-lg">🔙 Back to List</a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

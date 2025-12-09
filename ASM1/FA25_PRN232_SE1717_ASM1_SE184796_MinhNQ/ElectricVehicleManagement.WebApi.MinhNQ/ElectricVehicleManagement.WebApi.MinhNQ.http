@@ -1,0 +1,6 @@
+@ElectricVehicleManagement.WebApi.MinhNQ_HostAddress = http://localhost:5193
+
+GET {{ElectricVehicleManagement.WebApi.MinhNQ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

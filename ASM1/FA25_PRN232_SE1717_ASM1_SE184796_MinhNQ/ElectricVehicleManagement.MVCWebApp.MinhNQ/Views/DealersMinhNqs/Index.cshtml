@@ -1,0 +1,196 @@
+﻿@model IEnumerable<ElectricVehicleManagement.Repositories.MinhNQ.Models.DealersMinhNq>
+@using X.PagedList
+@using X.PagedList.Mvc.Core
+@using ElectricVehicleManagement.Repositories.MinhNQ.ModelExtentions
+
+@{
+    ViewData["Title"] = "Dealers Management";
+    var searchRequest = ViewBag.SearchRequest as DealersMinhNqSearchRequest ?? new DealersMinhNqSearchRequest();
+
+    var paged = ViewBag.DealersMinhNqsList as IPagedList;
+    var total = paged?.TotalItemCount ?? Model?.Count() ?? 0;
+    var pageNumber = paged?.PageNumber ?? (searchRequest.CurrentPage ?? 1);
+    var pageSize = paged?.PageSize ?? (searchRequest.PageSize ?? 6);
+    var startIndex = total == 0 ? 0 : ((pageNumber - 1) * pageSize) + 1;
+    var endIndex = Math.Min(pageNumber * pageSize, total);
+}
+
+<div class="container mt-4">
+    <div class="bg-primary text-white p-4 rounded mb-4 text-center">
+        <h1 class="mb-2"> Dealers Management</h1>
+        <p class="mb-0">Manage and track all electric vehicle dealers</p>
+    </div>
+
+    <div class="card shadow mb-4">
+        <div class="card-header bg-info text-white">
+            <h5 class="mb-0"> Search Dealers</h5>
+        </div>
+        <div class="card-body">
+            <form asp-action="Index" method="get">
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label class="form-label fw-bold"> Dealer Name</label>
+                            <input type="text" id="dealerName" name="dealerName" value="@searchRequest?.dealerName" 
+                                   class="form-control" placeholder="Enter dealer name" />
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label class="form-label fw-bold"> Phone Number</label>
+                            <input type="text" id="phoneNumber" name="phoneNumber" value="@searchRequest?.phoneNumber" 
+                                   class="form-control" placeholder="Enter phone number" />
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <label class="form-label fw-bold"> Contract Date</label>
+                            <input type="date" id="contractDate" name="contractDate" 
+                                   value="@(searchRequest?.contractDate?.ToString("yyyy-MM-dd"))" 
+                                   class="form-control" />
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-success"> Search</button>
+                            <a asp-action="Index" class="btn btn-secondary"> Clear</a>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <a href="@Url.Action("Create")" class="btn btn-success btn-lg">
+             Add New Dealer
+        </a>
+        <div class="alert alert-info mb-0">
+             @(Model?.Count() ?? 0) dealers on this page
+            @if (paged != null && paged.TotalItemCount > 0)
+            {
+                <br><small>Total: @paged.TotalItemCount dealers (Page @paged.PageNumber of @paged.PageCount)</small>
+            }
+        </div>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-lg-6 col-xl-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-header bg-info text-white">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h5 class="card-title mb-1"> @item.DealerName</h5>
+                                    <small>ID: @item.DealerMinhNqid</small>
+                                </div>
+                                @if (item.IsActive == true)
+                                {
+                                    <span class="badge bg-success"> Active</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger"> Inactive</span>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div class="card-body">
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <div class="border rounded p-2">
+                                        <div class="text-muted small"> Location</div>
+                                        <div class="fw-bold">@item.Location</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-6">
+                                    <div class="border rounded p-2 text-center">
+                                        <div class="text-muted small"> Contact</div>
+                                        <div class="fw-bold">@item.ContactPerson</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-6">
+                                    <div class="border rounded p-2 text-center">
+                                        <div class="text-muted small"> Phone</div>
+                                        <div class="fw-bold">@item.PhoneNumber</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-6">
+                                    <div class="border rounded p-2 text-center">
+                                        <div class="text-muted small"> Sales Target</div>
+                                        <div class="fw-bold text-success">$@item.SalesTarget?.ToString("N0")</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-6">
+                                    <div class="border rounded p-2 text-center">
+                                        <div class="text-muted small"> Debt Amount</div>
+                                        @if (item.DebtAmount > 0)
+                                        {
+                                            <div class="fw-bold text-danger">$@item.DebtAmount?.ToString("N0")</div>
+                                        }
+                                        else
+                                        {
+                                            <div class="fw-bold text-success">$0</div>
+                                        }
+                                    </div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <div class="border rounded p-2 text-center">
+                                        <div class="text-muted small"> Contract Date</div>
+                                        <div class="fw-bold">@item.ContractDate?.ToString("MMM dd, yyyy")</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card-footer bg-light">
+                            <div class="d-flex gap-2 justify-content-center">
+                                <a asp-action="Details" asp-route-id="@item.DealerMinhNqid" class="btn btn-sm btn-info"> Details</a>
+                                <a asp-action="Edit" asp-route-id="@item.DealerMinhNqid" class="btn btn-sm btn-warning"> Edit</a>
+                                <a asp-action="Delete" asp-route-id="@item.DealerMinhNqid" class="btn btn-sm btn-danger"> Delete</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        @if (paged != null && paged.PageCount > 1)
+        {
+            <div class="d-flex justify-content-center mt-4">
+                @Html.PagedListPager(paged, page => Url.Action("Index", new { 
+                    dealerName = searchRequest?.dealerName, 
+                    phoneNumber = searchRequest?.phoneNumber, 
+                    contractDate = searchRequest?.contractDate?.ToString("yyyy-MM-dd"),
+                    CurrentPage = page,
+                    pageSize = pageSize
+                }), new PagedListRenderOptions
+                {
+                    DisplayLinkToFirstPage = PagedListDisplayMode.Always,
+                    DisplayLinkToLastPage = PagedListDisplayMode.Always,
+                    DisplayLinkToPreviousPage = PagedListDisplayMode.Always,
+                    DisplayLinkToNextPage = PagedListDisplayMode.Always,
+                    MaximumPageNumbersToDisplay = 5,
+                    LiElementClasses = new string[] { "page-item" },
+                    PageClasses = new string[] { "page-link" },
+                    UlElementClasses = new string[] { "pagination" }
+                })
+            </div>
+        }
+    }
+    else
+    {
+        <div class="alert alert-warning text-center">
+            <h4> No dealers found</h4>
+            <p>Try adjusting your search criteria or add a new dealer.</p>
+        </div>
+    }
+</div>

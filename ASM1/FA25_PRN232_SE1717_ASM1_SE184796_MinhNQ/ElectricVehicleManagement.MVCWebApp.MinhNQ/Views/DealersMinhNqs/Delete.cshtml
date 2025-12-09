@@ -1,0 +1,107 @@
+@model ElectricVehicleManagement.Repositories.MinhNQ.Models.DealersMinhNq
+
+@{
+    ViewData["Title"] = "Delete Dealer";
+}
+
+<div class="container mt-4">
+    <div class="bg-danger text-white p-4 rounded mb-4 text-center">
+        <h1 class="mb-2">⚠️ Delete Dealer</h1>
+        <p class="mb-0">Are you sure you want to delete this dealer?</p>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow border-danger">
+                <div class="card-header bg-danger text-white">
+                    <h4 class="mb-0">⚠️ Confirm Deletion</h4>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-warning">
+                        <strong>Warning!</strong> This action cannot be undone. All data related to this dealer will be permanently deleted.
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 bg-light">
+                                <h6 class="text-muted mb-1">🏢 Dealer Name</h6>
+                                <p class="mb-0 fw-bold">@Model.DealerName</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 bg-light">
+                                <h6 class="text-muted mb-1">📍 Location</h6>
+                                <p class="mb-0 fw-bold">@Model.Location</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 bg-light">
+                                <h6 class="text-muted mb-1">👤 Contact Person</h6>
+                                <p class="mb-0 fw-bold">@Model.ContactPerson</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 bg-light">
+                                <h6 class="text-muted mb-1">📞 Phone Number</h6>
+                                <p class="mb-0 fw-bold">@Model.PhoneNumber</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 bg-light">
+                                <h6 class="text-muted mb-1">💰 Sales Target</h6>
+                                <p class="mb-0 fw-bold text-success">$@Model.SalesTarget?.ToString("N0")</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 bg-light">
+                                <h6 class="text-muted mb-1">💳 Debt Amount</h6>
+                                @if (Model.DebtAmount > 0)
+                                {
+                                    <p class="mb-0 fw-bold text-danger">$@Model.DebtAmount?.ToString("N0")</p>
+                                }
+                                else
+                                {
+                                    <p class="mb-0 fw-bold text-success">$0</p>
+                                }
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 bg-light">
+                                <h6 class="text-muted mb-1">📅 Contract Date</h6>
+                                <p class="mb-0 fw-bold">@Model.ContractDate?.ToString("MMM dd, yyyy")</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 bg-light">
+                                <h6 class="text-muted mb-1">✅ Status</h6>
+                                @if (Model.IsActive == true)
+                                {
+                                    <span class="badge bg-success">Active</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger">Inactive</span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+
+                    <form asp-action="Delete" method="post" class="mt-4">
+                        <input type="hidden" asp-for="DealerMinhNqid" />
+                        <div class="d-flex gap-2 justify-content-center">
+                            <button type="submit" class="btn btn-danger btn-lg">🗑️ Confirm Delete</button>
+                            <a asp-action="Index" class="btn btn-secondary btn-lg">🔙 Cancel</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

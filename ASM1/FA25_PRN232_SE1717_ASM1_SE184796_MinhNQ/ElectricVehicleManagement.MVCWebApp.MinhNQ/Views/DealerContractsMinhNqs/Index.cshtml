@@ -1,0 +1,157 @@
+@model IEnumerable<ElectricVehicleManagement.Repositories.MinhNQ.Models.DealerContractsMinhNq>
+
+@{
+    ViewData["Title"] = "Dealer Contracts Management";
+}
+
+<div class="container mt-4">
+    <div class="bg-success text-white p-4 rounded mb-4 text-center">
+        <h1 class="mb-2"><i class="bi bi-file-earmark-text"></i> Dealer Contracts Management</h1>
+        <p class="mb-0">Manage all dealer contracts and their details</p>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <a href="@Url.Action("Create")" class="btn btn-success btn-lg">
+            <i class="bi bi-plus-circle"></i> Add New Contract
+        </a>
+        <div class="alert alert-info mb-0">
+            <i class="bi bi-info-circle"></i> Total: @(Model?.Count() ?? 0) contracts
+        </div>
+    </div>
+
+    @if (!string.IsNullOrEmpty(ViewBag.ErrorMessage))
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="bi bi-exclamation-triangle"></i> @ViewBag.ErrorMessage
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="bi bi-exclamation-triangle"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-lg-6 col-xl-4 mb-4">
+                    <div class="card h-100 shadow-sm border-success">
+                        <div class="card-header bg-success text-white">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h5 class="card-title mb-1"><i class="bi bi-file-earmark-check"></i> Contract ID</h5>
+                                    <h4 class="mb-0">#@item.ContractMinhNqid</h4>
+                                </div>
+                                @if (item.IsSigned == true)
+                                {
+                                    <span class="badge bg-light text-success fs-6">
+                                        <i class="bi bi-check-circle-fill"></i> Signed
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-warning text-dark fs-6">
+                                        <i class="bi bi-hourglass-split"></i> Unsigned
+                                    </span>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div class="card-body">
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <div class="border rounded p-3 bg-light">
+                                        <div class="text-muted small mb-1">
+                                            <i class="bi bi-calendar-check"></i> Contract Date
+                                        </div>
+                                        <div class="fw-bold fs-5">
+                                            @(item.ContractDate?.ToString("MMM dd, yyyy") ?? "N/A")
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <div class="border rounded p-3 bg-light">
+                                        <div class="text-muted small mb-1">
+                                            <i class="bi bi-calendar-x"></i> Expiry Date
+                                        </div>
+                                        <div class="fw-bold fs-5">
+                                            @if (item.ExpiryDate.HasValue)
+                                            {
+                                                var daysUntilExpiry = (item.ExpiryDate.Value - DateTime.Now).Days;
+                                                <span class="@(daysUntilExpiry < 30 ? "text-danger" : daysUntilExpiry < 90 ? "text-warning" : "text-success")">
+                                                    @item.ExpiryDate?.ToString("MMM dd, yyyy")
+                                                </span>
+                                                @if (daysUntilExpiry > 0)
+                                                {
+                                                    <small class="text-muted d-block">(@daysUntilExpiry days left)</small>
+                                                }
+                                                else if (daysUntilExpiry < 0)
+                                                {
+                                                    <small class="text-danger d-block">(Expired @Math.Abs(daysUntilExpiry) days ago)</small>
+                                                }
+                                            }
+                                            else
+                                            {
+                                                <span class="text-muted">N/A</span>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <div class="border rounded p-3 bg-light">
+                                        <div class="text-muted small mb-1">
+                                            <i class="bi bi-file-earmark-text"></i> Contract Status
+                                        </div>
+                                        <div class="fw-bold">
+                                            @if (item.IsSigned == true)
+                                            {
+                                                <span class="badge bg-success fs-6">
+                                                    <i class="bi bi-check-circle"></i> Signed & Active
+                                                </span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-warning text-dark fs-6">
+                                                    <i class="bi bi-clock-history"></i> Pending Signature
+                                                </span>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card-footer bg-light">
+                            <div class="d-flex gap-2 justify-content-center">
+                                <a asp-action="Details" asp-route-id="@item.ContractMinhNqid" class="btn btn-sm btn-info">
+                                    <i class="bi bi-eye"></i> Details
+                                </a>
+                                <a asp-action="Edit" asp-route-id="@item.ContractMinhNqid" class="btn btn-sm btn-warning">
+                                    <i class="bi bi-pencil"></i> Edit
+                                </a>
+                                <a asp-action="Delete" asp-route-id="@item.ContractMinhNqid" class="btn btn-sm btn-danger">
+                                    <i class="bi bi-trash"></i> Delete
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning text-center">
+            <h4><i class="bi bi-exclamation-triangle"></i> No contracts found</h4>
+            <p>Click "Add New Contract" to create your first dealer contract.</p>
+        </div>
+    }
+</div>

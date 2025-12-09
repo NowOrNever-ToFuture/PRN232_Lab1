@@ -1,0 +1,571 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\models\\dealersminhnq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\models\\dealersminhnq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\models\\dealercontractsminhnq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\models\\dealercontractsminhnq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F949DA58-4FA7-4547-A9CC-0C2E510209F3}|ElectricVehicleManagement.Services.MinhNQ\\ElectricVehicleManagement.Services.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.services.minhnq\\services\\dealersminhnqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F949DA58-4FA7-4547-A9CC-0C2E510209F3}|ElectricVehicleManagement.Services.MinhNQ\\ElectricVehicleManagement.Services.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.services.minhnq\\services\\dealersminhnqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F949DA58-4FA7-4547-A9CC-0C2E510209F3}|ElectricVehicleManagement.Services.MinhNQ\\ElectricVehicleManagement.Services.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.services.minhnq\\services\\idealersminhnqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F949DA58-4FA7-4547-A9CC-0C2E510209F3}|ElectricVehicleManagement.Services.MinhNQ\\ElectricVehicleManagement.Services.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.services.minhnq\\services\\idealersminhnqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\dealersminhnqrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\dealersminhnqrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\basic\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\basic\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F949DA58-4FA7-4547-A9CC-0C2E510209F3}|ElectricVehicleManagement.Services.MinhNQ\\ElectricVehicleManagement.Services.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.services.minhnq\\services\\systemuseraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F949DA58-4FA7-4547-A9CC-0C2E510209F3}|ElectricVehicleManagement.Services.MinhNQ\\ElectricVehicleManagement.Services.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.services.minhnq\\services\\systemuseraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.webapi.minhnq\\electricvehiclemanagement.webapi.minhnq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.webapi.minhnq\\electricvehiclemanagement.webapi.minhnq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.webapi.minhnq\\controllers\\systemuseraccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.webapi.minhnq\\controllers\\systemuseraccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\dealercontractsminhnqrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\dealercontractsminhnqrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.webapi.minhnq\\controllers\\dealersminhnqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.webapi.minhnq\\controllers\\dealersminhnqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\dbcontext\\fa25_prn232_se1717_g1_electricvehiclemanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\dbcontext\\fa25_prn232_se1717_g1_electricvehiclemanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\systemuseraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\systemuseraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\modelextentions\\searchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\modelextentions\\searchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\modelextentions\\paginationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\modelextentions\\paginationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.webapi.minhnq\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.webapi.minhnq\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\electricvehiclemanagement.repositories.minhnq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\electricvehiclemanagement.repositories.minhnq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F949DA58-4FA7-4547-A9CC-0C2E510209F3}|ElectricVehicleManagement.Services.MinhNQ\\ElectricVehicleManagement.Services.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.services.minhnq\\services\\dealercontractsminhnqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F949DA58-4FA7-4547-A9CC-0C2E510209F3}|ElectricVehicleManagement.Services.MinhNQ\\ElectricVehicleManagement.Services.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.services.minhnq\\services\\dealercontractsminhnqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\views\\account\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\views\\account\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.mvcwebapp.minhnq\\electricvehiclemanagement.mvcwebapp.minhnq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E871033D-0978-491F-9742-F902A3D041C8}|ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.mvcwebapp.minhnq\\electricvehiclemanagement.mvcwebapp.minhnq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.webapi.minhnq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.webapi.minhnq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.repositories.minhnq\\models\\systemuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6C644E-5672-4B23-9ED8-B446E9CE00F4}|ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.repositories.minhnq\\models\\systemuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|d:\\workspace\\studyatschool\\prn232\\asm1\\fa25_prn232_se1717_asm1_se184796_minhnq\\electricvehiclemanagement.webapi.minhnq\\controllers\\dealercontractsminhnqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23FE1126-1A10-49FD-A969-1EB1A7FDE8EA}|ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj|solutionrelative:electricvehiclemanagement.webapi.minhnq\\controllers\\dealercontractsminhnqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\Basic\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\Basic\\GenericRepository.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\Basic\\GenericRepository.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\Basic\\GenericRepository.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAgwIQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:39:13.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DealersMinhNqRepository.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\DealersMinhNqRepository.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\DealersMinhNqRepository.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\DealersMinhNqRepository.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\DealersMinhNqRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:06:13.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ElectricVehicleManagement.WebApi.MinhNQ.csproj",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj",
+              "RelativeToolTip": "ElectricVehicleManagement.WebApi.MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T13:55:28.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SystemUserAccountsController.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\SystemUserAccountsController.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\SystemUserAccountsController.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\SystemUserAccountsController.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\SystemUserAccountsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwEEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:56:50.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DealersMinhNq.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\Models\\DealersMinhNq.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\Models\\DealersMinhNq.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\Models\\DealersMinhNq.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\Models\\DealersMinhNq.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:16:45.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DealersMinhNqService.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Services.MinhNQ\\Services\\DealersMinhNqService.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Services.MinhNQ\\Services\\DealersMinhNqService.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Services.MinhNQ\\Services\\DealersMinhNqService.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Services.MinhNQ\\Services\\DealersMinhNqService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T09:11:56.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DealerContractsMinhNq.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\Models\\DealerContractsMinhNq.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\Models\\DealerContractsMinhNq.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\Models\\DealerContractsMinhNq.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\Models\\DealerContractsMinhNq.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:38:25.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IDealersMinhNqService.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Services.MinhNQ\\Services\\IDealersMinhNqService.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Services.MinhNQ\\Services\\IDealersMinhNqService.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Services.MinhNQ\\Services\\IDealersMinhNqService.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Services.MinhNQ\\Services\\IDealersMinhNqService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T09:13:31.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SystemUserAccountService.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Services.MinhNQ\\Services\\SystemUserAccountService.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Services.MinhNQ\\Services\\SystemUserAccountService.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Services.MinhNQ\\Services\\SystemUserAccountService.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Services.MinhNQ\\Services\\SystemUserAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T09:03:27.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DealerContractsMinhNqRepository.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\DealerContractsMinhNqRepository.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\DealerContractsMinhNqRepository.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\DealerContractsMinhNqRepository.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\DealerContractsMinhNqRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:19:21.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DealersMinhNqController.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\DealersMinhNqController.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\DealersMinhNqController.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\DealersMinhNqController.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\DealersMinhNqController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:08:12.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\DBContext\\FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\DBContext\\FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\DBContext\\FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\DBContext\\FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:33:28.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SystemUserAccountRepository.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\SystemUserAccountRepository.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\SystemUserAccountRepository.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\SystemUserAccountRepository.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\SystemUserAccountRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvxAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:56:06.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SearchRequest.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\ModelExtentions\\SearchRequest.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\ModelExtentions\\SearchRequest.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\ModelExtentions\\SearchRequest.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\ModelExtentions\\SearchRequest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T08:42:47.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PaginationResult.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\ModelExtentions\\PaginationResult.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\ModelExtentions\\PaginationResult.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\ModelExtentions\\PaginationResult.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\ModelExtentions\\PaginationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T08:47:50.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\appsettings.json",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.WebApi.MinhNQ\\appsettings.json",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\appsettings.json",
+              "RelativeToolTip": "ElectricVehicleManagement.WebApi.MinhNQ\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-19T06:45:47.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ElectricVehicleManagement.Repositories.MinhNQ.csproj",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T17:30:48.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DealerContractsMinhNqService.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Services.MinhNQ\\Services\\DealerContractsMinhNqService.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Services.MinhNQ\\Services\\DealerContractsMinhNqService.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Services.MinhNQ\\Services\\DealerContractsMinhNqService.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Services.MinhNQ\\Services\\DealerContractsMinhNqService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T09:07:06.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Forbidden.cshtml",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Views\\Account\\Forbidden.cshtml",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Views\\Account\\Forbidden.cshtml",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Views\\Account\\Forbidden.cshtml",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Views\\Account\\Forbidden.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T19:50:32.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Program.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Program.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Program.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T19:21:03.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T19:44:31.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T19:45:30.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T19:50:19.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T18:35:48.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:34:23.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SystemUserAccount.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\Models\\SystemUserAccount.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.Repositories.MinhNQ\\Models\\SystemUserAccount.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.Repositories.MinhNQ\\Models\\SystemUserAccount.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.Repositories.MinhNQ\\Models\\SystemUserAccount.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:38:54.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T18:32:54.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.MVCWebApp.MinhNQ\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ElectricVehicleManagement.MVCWebApp.MinhNQ\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T18:40:09.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\Program.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.WebApi.MinhNQ\\Program.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\Program.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.WebApi.MinhNQ\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:52:08.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DealerContractsMinhNqController.cs",
+              "DocumentMoniker": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\DealerContractsMinhNqController.cs",
+              "RelativeDocumentMoniker": "ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\DealerContractsMinhNqController.cs",
+              "ToolTip": "D:\\Workspace\\StudyAtSchool\\PRN232\\ASM1\\FA25_PRN232_SE1717_ASM1_SE184796_MinhNQ\\ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\DealerContractsMinhNqController.cs",
+              "RelativeToolTip": "ElectricVehicleManagement.WebApi.MinhNQ\\Controllers\\DealerContractsMinhNqController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:07:19.425Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 151,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

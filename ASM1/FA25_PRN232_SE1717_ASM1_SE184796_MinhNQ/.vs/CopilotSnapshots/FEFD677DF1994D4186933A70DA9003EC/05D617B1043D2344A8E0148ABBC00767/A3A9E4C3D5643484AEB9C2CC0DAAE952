@@ -1,0 +1,25 @@
+﻿using ElectricVehicleManagement.Repositories.MinhNQ.Basic;
+using ElectricVehicleManagement.Repositories.MinhNQ.DBContext;
+using ElectricVehicleManagement.Repositories.MinhNQ.Models;
+using Microsoft.EntityFrameworkCore;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ElectricVehicleManagement.Repositories.MinhNQ
+{
+    public class SystemUserAccountRepository : GenericRepository<SystemUserAccount>
+    {
+        public SystemUserAccountRepository() { }
+        public SystemUserAccountRepository(FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext context) => _context = context;
+        
+        public async Task<SystemUserAccount> GetUserAccount(string userName, string password)
+        {
+            // Try to find user by Email (since your DB shows Email field has values like "Accountant@")
+            return await _context.SystemUserAccounts
+                .FirstOrDefaultAsync(u => u.Email == userName && u.Password == password);
+        }
+    }
+}
